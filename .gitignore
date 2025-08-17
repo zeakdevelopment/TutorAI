@@ -1,0 +1,75 @@
+# ========================
+# 💻 Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+*.sqlite3
+
+# 🧪 Virtual Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+*.env
+*.env.*
+
+# 📒 Jupyter Notebooks
+.ipynb_checkpoints/
+
+# 🧪 MyPy, Pytest, Coverage
+.mypy_cache/
+.pytest_cache/
+coverage.*
+.cache
+nosetests.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# 🧠 Model Artifacts
+*.pt
+*.bin
+*.pkl
+*.ckpt
+*.tflite
+*.onnx
+
+# 🧬 HuggingFace Cache
+.cache/
+~/.cache/huggingface/
+
+# 🧠 Vector Store Artifacts (e.g., FAISS)
+data/
+*.faiss
+*.index
+
+# 🧾 Temp/Test/Backup Files
+*.tmp
+*.bak
+*.swp
+*.old
+*.orig
+
+# 🧑‍💻 IDEs & Editors
+.vscode/
+.idea/
+
+# 🍏 macOS
+.DS_Store
+
+# 🌐 Node/NPM (for optional frontend builds)
+node_modules/
+package-lock.json
+
+# 📦 Packaging
+dist/
+build/
+*.egg-info/
+
+# 📊 Streamlit
+.streamlit/config.toml
